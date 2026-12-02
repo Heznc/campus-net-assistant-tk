@@ -183,6 +183,11 @@ campusnet-tk/
 
 **能打包成 exe 吗？** 可以：`tools\build_exe.ps1`（onedir + 附带源码）。注意上面「已知限制」里的托盘问题。
 
+## 界面规范
+
+这套界面的完整设计规范已整理成可复用提示词：[docs/UI_PROMPT.md](docs/UI_PROMPT.md)。
+把它整段贴给任意编码助手，就能按同样的视觉风格做别的工具。
+
 ## 许可证
 
 GNU General Public License v3.0，见 [LICENSE](LICENSE)。
